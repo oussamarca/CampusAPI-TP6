@@ -11,3 +11,6 @@ CampusAPI-mobile/.env.*
 *.tsbuildinfo
 .DS_Store
 npm-debug.log*
+
+CampusAPI-mobile/.claude/
+CampusAPI-mobile/.vscode/
