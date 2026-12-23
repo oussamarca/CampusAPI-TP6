@@ -1,0 +1,13 @@
+﻿node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.local
+.env.*.local
+CampusAPI-mobile/.env
+CampusAPI-mobile/.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
